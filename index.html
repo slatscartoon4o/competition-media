@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Competition Media</title>
+    <meta name="description" content="Public pitch and demo videos for competition submissions." />
+    <style>
+      :root {
+        --bg: #0d0f14;
+        --surface: #161a23;
+        --border: #262c3a;
+        --ink: #e8ecf4;
+        --ink-2: #9aa4b8;
+        --accent: #f5a524;
+        --radius: 12px;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font: 15px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 48px 20px 72px; }
+      header { margin-bottom: 36px; }
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(28px, 4vw, 40px);
+        letter-spacing: -0.02em;
+        font-weight: 650;
+      }
+      h1 .dot { color: var(--accent); }
+      .lede { margin: 0; color: var(--ink-2); max-width: 62ch; }
+      .grid {
+        display: grid;
+        gap: 22px;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      .card video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #000;
+      }
+      .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+      .card h2 { margin: 0; font-size: 17px; font-weight: 620; letter-spacing: -0.01em; }
+      .card p { margin: 0; color: var(--ink-2); font-size: 13.5px; }
+      .card-foot { margin-top: auto; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+      a.dl {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #1a1206;
+        font-weight: 620;
+        font-size: 13.5px;
+        text-decoration: none;
+      }
+      a.dl:hover { filter: brightness(1.08); }
+      .meta { color: var(--ink-2); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+      footer { margin-top: 48px; color: var(--ink-2); font-size: 13px; border-top: 1px solid var(--border); padding-top: 20px; }
+      footer code { color: var(--ink); font-size: 12.5px; }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f6f7fa;
+          --surface: #ffffff;
+          --border: #e2e6ee;
+          --ink: #11151c;
+          --ink-2: #5a6478;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Competition Media<span class="dot">.</span></h1>
+        <p class="lede">
+          Public pitch and demo videos for hackathon submissions. Each file is served as-is from
+          GitHub Pages &mdash; play it here, or download the exact bytes that were submitted.
+        </p>
+      </header>
+
+      <main class="grid">
+        <article class="card">
+          <video controls preload="metadata" width="1280" height="720">
+            <source src="pulseglance-g2-pitch.mp4" type="video/mp4" />
+            Your browser cannot play this video.
+            <a href="pulseglance-g2-pitch.mp4">Download the MP4 instead</a>.
+          </video>
+          <div class="card-body">
+            <h2>PulseGlance G2 &mdash; pitch</h2>
+            <p>Even Realities G2 smart-glasses application pitch.</p>
+            <div class="card-foot">
+              <a class="dl" href="pulseglance-g2-pitch.mp4" download>Download MP4</a>
+              <span class="meta">6,471,671 bytes</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls preload="metadata" width="1280" height="720">
+            <source src="glassblade-trailer.mp4" type="video/mp4" />
+            Your browser cannot play this video.
+            <a href="glassblade-trailer.mp4">Download the MP4 instead</a>.
+          </video>
+          <div class="card-body">
+            <h2>Glassblade &mdash; trailer</h2>
+            <p>Chroma Awards Season 2 submission trailer.</p>
+            <div class="card-foot">
+              <a class="dl" href="glassblade-trailer.mp4" download>Download MP4</a>
+              <span class="meta">8,164,075 bytes</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls preload="metadata" width="1280" height="720">
+            <source src="cindervale-trailer.mp4" type="video/mp4" />
+            Your browser cannot play this video.
+            <a href="cindervale-trailer.mp4">Download the MP4 instead</a>.
+          </video>
+          <div class="card-body">
+            <h2>Cindervale RPG &mdash; trailer</h2>
+            <p>Chroma Awards Season 2 submission trailer.</p>
+            <div class="card-foot">
+              <a class="dl" href="cindervale-trailer.mp4" download>Download MP4</a>
+              <span class="meta">13,687,197 bytes</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls preload="metadata" width="1280" height="720">
+            <source src="pulsehook-toggle-wars-demo.mp4" type="video/mp4" />
+            Your browser cannot play this video.
+            <a href="pulsehook-toggle-wars-demo.mp4">Download the MP4 instead</a>.
+          </video>
+          <div class="card-body">
+            <h2>PulseHook &mdash; Toggle Wars demo</h2>
+            <p>Flagsmith hackathon submission demo.</p>
+            <div class="card-foot">
+              <a class="dl" href="pulsehook-toggle-wars-demo.mp4" download>Download MP4</a>
+              <span class="meta">1,161,408 bytes</span>
+            </div>
+          </div>
+        </article>
+      </main>
+
+      <footer>
+        Direct links are stable:
+        <code>https://slatscartoon4o.github.io/competition-media/&lt;file&gt;.mp4</code>.
+        Served by GitHub Pages.
+      </footer>
+    </div>
+  </body>
+</html>
